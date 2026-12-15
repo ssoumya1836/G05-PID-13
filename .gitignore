@@ -1,0 +1,22 @@
+# VS Code
+.vscode/
+
+# Java compiled files
+*.class
+**/bin/
+
+# Logs
+**/logs/
+*.log
+
+# Environment and secrets
+.env
+*.env
+
+# Build output
+**/out/
+**/target/
+
+# OS files
+.DS_Store
+Thumbs.db
