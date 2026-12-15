@@ -1,19 +1,22 @@
-# Ignore all VS Code folders
-.vscode/
 
-# Ignore all lib folders anywhere in project
-lib/
+# VS Code settings (all locations)
+.vscode/
 
 # Java compiled files
 *.class
+**/bin/
 
-# Build folders
-bin/
-out/
-target/
+# Logs
+**/logs/
+*.log
 
-# Environment files
+# Environment and secrets
 .env
+*.env
+
+# Build output
+**/out/
+**/target/
 
 # OS files
 .DS_Store
