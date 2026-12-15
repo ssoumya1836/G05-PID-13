@@ -1,0 +1,20 @@
+# Ignore all VS Code folders
+.vscode/
+
+# Ignore all lib folders anywhere in project
+lib/
+
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+out/
+target/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
