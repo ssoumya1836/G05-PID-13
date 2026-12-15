@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "NEXUS - JAVA/src",
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "NEXUS - JAVA/lib/**/*.jar",
+        "lib/**/*.jar"
+    ]
+}

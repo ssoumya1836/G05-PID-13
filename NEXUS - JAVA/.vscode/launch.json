@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "NexusCampusApp",
+            "request": "launch",
+            "mainClass": "com.nexus.NexusCampusApp",
+            "projectName": "NEXUS - JAVA",
+            "classPaths": [
+                "${workspaceFolder}/lib/mysql-connector-j.jar",
+                "${workspaceFolder}/bin"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}
