@@ -20,3 +20,6 @@
 # OS files
 .DS_Store
 Thumbs.db
+
+# Ignore only root lib folder
+/lib/
